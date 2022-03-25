@@ -1,4 +1,3 @@
-# Toys Shop Project
 ## cf-toys-shop history
 This is my first php project. Toys shop project which I attempted to use my basic CSS, SQL and, PHP (since 2018) to create them and use for selling cute product like doll, backpack, pillow etc. but I don't have much budget to do some marketing. So, This project was suspended.
 ## What did I get from this project ?
