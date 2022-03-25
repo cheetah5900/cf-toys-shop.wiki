@@ -1,0 +1,5 @@
+# Toys Shop Project
+## cf-toys-shop history
+This is my first php project. Toys shop project which I attempted to use my basic CSS, SQL and, PHP (since 2018) to create them and use for selling cute product like doll, backpack, pillow etc. but I don't have much budget to do some marketing. So, This project was suspended.
+## What did I get from this project ?
+After I've done this project, I realized CSS language is very important to front-end developer. So, I tried to practice CSS with downloading some template in website and learn these template to understand, How can I make good design like this?. Nowadays, I knew that doing like that is the wrong way because I don't even know about how CSS layout work and it caused me difficult developing and I need to understand more basic before learn other templates.
